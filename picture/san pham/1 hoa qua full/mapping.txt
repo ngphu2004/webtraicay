@@ -1,0 +1,121 @@
+ID: 1 | Name: Xoài tròn Yên Châu | File: 1.png
+ID: 2 | Name: Mận Hậu Mộc Châu | File: 2.jpg
+ID: 3 | Name: Sơn Tra (Táo Mèo) | File: 3.jpg
+ID: 4 | Name: Na Dai Mai Sơn | File: 4.jpg
+ID: 5 | Name: Táo Envy | File: 5.webp
+ID: 6 | Name: Táo Juliet (Hữu cơ) | File: 6.jpg
+ID: 7 | Name: Lê nâu Hàn Quốc | File: 7.avif
+ID: 8 | Name: Mận Bắc Hà | File: 8.webp
+ID: 9 | Name: Đào Sa Pa | File: 9.jpg
+ID: 10 | Name: Cam sành Lục Yên | File: 10.jpg
+ID: 11 | Name: Hồng không hạt | File: 11.jpg
+ID: 12 | Name: Bưởi Diễn | File: 12.jpg
+ID: 13 | Name: Cam Cao Phong | File: 13.jpg
+ID: 14 | Name: Quýt Ôn Châu | File: 14.webp
+ID: 15 | Name: Quả óc chó | File: 15.jpg
+ID: 16 | Name: Đào rừng | File: 16.jpg
+ID: 17 | Name: Nhãn sông Mã | File: 17.jpg
+ID: 18 | Name: Cam sành | File: 18.jpg
+ID: 19 | Name: Hồng không hạt Quản Bạ | File: 19.jpg
+ID: 20 | Name: Cam sành Hàm Yên | File: 20.webp
+ID: 21 | Name: Hồng không hạt Xuân Vân | File: 21.jpg
+ID: 22 | Name: Hạt dẻ Trùng Khánh | File: 22.png
+ID: 23 | Name: Quýt Quang Hán | File: 23.jpg
+ID: 24 | Name: Quýt Bắc Kạn | File: 24.jpg
+ID: 25 | Name: Lê má hồng Nam Phi (Forelle Pear) | File: 25.jpg
+ID: 26 | Name: Quả mộc qua (Quince) | File: 26.jpg
+ID: 27 | Name: Lê Thiên đường (Paradise Pear) | File: 27.jpg
+ID: 28 | Name: Táo nê / Bình bát tây (Custard Apple) | File: 28.jpg
+ID: 29 | Name: Lê Nhật Bản (Japanese Hosui Pear) | File: 29.jpg
+ID: 30 | Name: Táo xanh Mỹ (Granny Smith Apple) | File: 30.jpg
+ID: 31 | Name: Lê sáp / Lê Anjou (Anjou Pear) | File: 31.jpg
+ID: 32 | Name: Nho Mẫu Đơn (Shine Muscat Grape) | File: 32.jpg
+ID: 33 | Name: Nho ngón tay (Moondrop Grape) | File: 33.jpg
+ID: 34 | Name: Việt quất (Blueberry) | File: 34.jpg
+ID: 35 | Name: Dâu tây đỏ (Strawberry) | File: 35.jpg
+ID: 36 | Name: Dâu tây trắng (White Strawberry / Pineberry) | File: 36.jpg
+ID: 37 | Name: Mâm xôi đỏ (Red Raspberry) | File: 37.jpg
+ID: 38 | Name: Mâm xôi đen (Blackberry) | File: 38.jpg
+ID: 39 | Name: Nam việt quất (Cranberry) | File: 39.jpg
+ID: 40 | Name: Quả lý chua đen (Blackcurrant) | File: 40.jpg
+ID: 41 | Name: Quả lý chua đỏ (Redcurrant) | File: 41.jpg
+ID: 42 | Name: Quả cơm cháy (Elderberry) | File: 42.jpg
+ID: 43 | Name: Quả dâu tằm xứ lạnh (Mulberry) | File: 43.jpg
+ID: 44 | Name: Quả lý gai (Gooseberry) | File: 44.jpg
+ID: 45 | Name: Quả việt quất xanh đen (Bilberry) | File: 45.jpg
+ID: 46 | Name: Quả mâm xôi vàng (Golden Raspberry) | File: 46.jpg
+ID: 47 | Name: Nho rượu Kyoho (Kyoho Grape) | File: 47.jpg
+ID: 48 | Name: Quả kỷ tử tươi (Fresh Goji Berry) | File: 48.jpg
+ID: 49 | Name: Quả anh đào đỏ / Cherry (Red Cherry) | File: 49.jpg
+ID: 50 | Name: Quả anh đào vàng (Rainier Cherry) | File: 50.jpg
+ID: 51 | Name: Quả tầm bóp Nam Mỹ (Golden Berry / Physalis) | File: 51.jpg
+ID: 52 | Name: Cam Navel (Navel Orange) | File: 52.jpg
+ID: 53 | Name: Cam Cara (ruột đỏ) (Cara Cara Orange) | File: 53.jpg
+ID: 54 | Name: Quýt Úc (Australian Mandarin) | File: 54.jpg
+ID: 55 | Name: Quýt Chum Hàn Quốc (Hallabong) | File: 55.jpg
+ID: 56 | Name: Chanh vàng (Lemon) | File: 56.jpg
+ID: 57 | Name: Chanh xanh (Lime) | File: 57.jpg
+ID: 58 | Name: Bưởi chùm (Grapefruit) | File: 58.jpg
+ID: 59 | Name: Chanh ngón tay (Finger Lime) | File: 59.jpg
+ID: 60 | Name: Quả thanh trà Thái (Marian Plum) | File: 60.jpg
+ID: 61 | Name: Cam lồi Dekopon (Dekopon) | File: 61.jpg
+ID: 62 | Name: Quýt đường Thái Lan (Thai Honey Tangerine) | File: 62.jpg
+ID: 63 | Name: Bưởi Ruby Thái Lan (Thai Ruby Grapefruit) | File: 63.jpg
+ID: 64 | Name: Quả quất ngọt (Kumquat) | File: 64.jpg
+ID: 65 | Name: Chanh cốm (Key Lime) | File: 65.jpg
+ID: 66 | Name: Cam máu (Blood Orange) | File: 66.jpg
+ID: 67 | Name: Chanh Thái (Chúc) (Kaffir Lime) | File: 67.jpg
+ID: 68 | Name: Quả Phật thủ (Buddha's Hand) | File: 68.jpg
+ID: 69 | Name: Cam Bergamot (Bergamot) | File: 69.jpg
+ID: 70 | Name: Quả bưởi tay (Pomelo) | File: 70.jpg
+ID: 71 | Name: Quýt Yuzu Nhật Bản (Yuzu) | File: 71.jpg
+ID: 72 | Name: Đào dẹt (Flat Peach) | File: 72.jpg
+ID: 73 | Name: Xuân đào (Nectarine) | File: 73.jpg
+ID: 74 | Name: Mận đen Úc (Black Plum) | File: 74.jpg
+ID: 75 | Name: Mận đường Chile (Sugar Plum) | File: 75.jpg
+ID: 76 | Name: Quả mơ (Apricot) | File: 76.jpg
+ID: 77 | Name: Kiwi vàng (Gold Kiwifruit) | File: 77.jpg
+ID: 78 | Name: Kiwi xanh (Green Kiwifruit) | File: 78.jpg
+ID: 79 | Name: Kiwi đỏ (Red Kiwifruit) | File: 79.jpg
+ID: 80 | Name: Quả bơ sáp Mỹ (Haas Avocado) | File: 80.jpg
+ID: 81 | Name: Lựu Tây Ban Nha (Spanish Pomegranate) | File: 81.jpg
+ID: 82 | Name: Quả sung Mỹ (Fresh Fig) | File: 82.jpg
+ID: 83 | Name: Chà là tươi (Fresh Dates) | File: 83.jpg
+ID: 84 | Name: Quả hồng giòn (Fuyu Persimmon) | File: 84.jpg
+ID: 85 | Name: Quả hồng treo gió (Dried Persimmon) | File: 85.jpg
+ID: 86 | Name: Na Đài Loan (Taiwanese Custard Apple) | File: 86.jpg
+ID: 87 | Name: Na sầu riêng (Atemoya) | File: 87.jpg
+ID: 88 | Name: Sầu riêng Musang King (Musang King Durian) | File: 88.jpg
+ID: 89 | Name: Sầu riêng Black Thorn (Black Thorn Durian) | File: 89.jpg
+ID: 90 | Name: Măng cụt Thái Lan (Thai Mangosteen) | File: 90.jpg
+ID: 91 | Name: Me Thái (Sweet Tamarind) | File: 91.jpg
+ID: 92 | Name: Thanh long vàng (Yellow Dragon Fruit) | File: 92.webp
+ID: 93 | Name: Chanh dây vàng (Golden Passion Fruit) | File: 93.webp
+ID: 94 | Name: Quả óc chó tươi (Fresh Walnut) | File: 94.jpg
+ID: 95 | Name: Quả hạt dẻ (Chestnut) | File: 95.jpg
+ID: 96 | Name: Quả dưa lưới Nhật (Japanese Musk Melon) | File: 96.jfif
+ID: 97 | Name: Dưa lê Hàn Quốc (Korean Melon) | File: 97.jpg
+ID: 98 | Name: Quả Pepino (Dưa Nam Mỹ) (Pepino Melon) | File: 98.webp
+ID: 99 | Name: Quả ô liu (Olive) | File: 99.jpg
+ID: 100 | Name: Quả hạt thông (Pine Nut) | File: 100.jpg
+ID: 101 | Name: Quả điều (Cashew Apple) | File: 101.jpg
+ID: 102 | Name: Quả vú sữa hoàng kim (Abiu) | File: 102.jpg
+ID: 103 | Name: Quả chôm chôm Thái (Thai Rambutan) | File: 103.jpg
+ID: 104 | Name: Quả nhãn xuồng Thái (Thai Longan) | File: 104.png
+ID: 105 | Name: Quả thốt nốt (Palmyra Fruit) | File: 105.jpg
+ID: 106 | Name: Quả Salak (Da rắn) (Salak / Snake Fruit) | File: 106.jpg
+ID: 107 | Name: Quả tầm bóp (Lồng đèn) (Cape Gooseberry) | File: 107.jpg
+ID: 108 | Name: Quả xương rồng (Prickly Pear) | File: 108.jpg
+ID: 109 | Name: Quả sầu riêng ruột đỏ (Red-fleshed Durian) | File: 109.jfif
+ID: 110 | Name: Quả mây Thái (Salacca) | File: 110.jpg
+ID: 111 | Name: Quả mận Cherry (Pluerry) | File: 111.jpg
+ID: 112 | Name: Quả Sapoche Mexico (Sapodilla) | File: 112.jpg
+ID: 113 | Name: Quả dưa sừng (Kiwano (Horned Melon)) | File: 113.jpg
+ID: 114 | Name: Quả thần kỳ (Miracle Fruit) | File: 114.jpg
+ID: 115 | Name: Quả vải không hạt (Seedless Lychee) | File: 115.jpg
+ID: 116 | Name: Quả mướp đắng rừng Thái (Thai Bitter Melon) | File: 116.webp
+ID: 117 | Name: Quả bơ ngón tay (Cocktail Avocado) | File: 117.jpg
+ID: 118 | Name: Quả khế ngọt Đài Loan (Starfruit) | File: 118.jpg
+ID: 119 | Name: Quả Jabuticaba (Nho thân gỗ) (Brazilian Grape Tree) | File: 119.jfif
+ID: 120 | Name: Quả lựu đen (Black Pomegranate) | File: 120.webp
+ID: 121 | Name: Quả việt quất đại (Jumbo Blueberry) | File: 121.jpg
